@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>VYO — Internet अब सबका</title>
+  <meta name="description" content="VYO — सस्ता और बढ़िया इंटरनेट। Join VYO to get fast, affordable internet across India." />
+  <style>
+    :root{
+      --blue:#0a74ff;
+      --accent:#ff6b00;
+      --bg:#f7f9fc;
+      --card:#ffffff;
+      --muted:#6b7280;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; margin:0; background:var(--bg); color:#111}
+    header{background:linear-gradient(90deg,var(--blue),#0072e6); color:white; padding:28px 18px;}
+    .container{max-width:1100px;margin:0 auto;padding:0 18px;}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:56px;height:56px;border-radius:8px; background:white;padding:6px}
+    .brand h1{font-size:20px;margin:0}
+    .nav{margin-left:auto}
+    .cta-btn{background:var(--accent);color:white;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+    .hero{display:flex;flex-wrap:wrap;align-items:center;gap:24px;padding:48px 0}
+    .hero-left{flex:1;min-width:260px}
+    .hero-left h2{font-size:32px;margin:6px 0 12px}
+    .hero-left p{color:var(--muted);line-height:1.6}
+    .hero-right{flex:1;min-width:260px;text-align:center}
+    .card{background:var(--card);padding:18px;border-radius:12px;box-shadow:0 6px 20px rgba(15,23,42,0.06)}
+    .features{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:22px}
+    .feature{background:var(--card);padding:16px;border-radius:10px}
+    footer{padding:20px 0;margin-top:28px;text-align:center;color:var(--muted)}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e6eef8;margin-top:8px}
+    form button{margin-top:10px;padding:10px 14px;border-radius:8px;border:0;background:var(--blue);color:white;font-weight:600}
+    @media (max-width:720px){
+      .hero{padding:28px 0}
+      .hero-left h2{font-size:24px}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center;">
+      <div class="brand">
+        <img src="logo.png" alt="VYO logo" />
+        <div>
+          <h1>VYO</h1>
+          <div style="font-size:12px;opacity:0.95">Internet अब सबका</div>
+        </div>
+      </div>
+      <div class="nav" style="margin-left:auto">
+        <a href="#plans" style="color:white;text-decoration:none;margin-right:12px">Plans</a>
+        <a href="#about" style="color:white;text-decoration:none;margin-right:12px">About</a>
+        <a class="cta-btn" href="#join">Join VYO</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-left">
+        <h2>तेज़, भरोसेमंद और किफायती इंटरनेट — हर घर के लिए</h2>
+        <p>VYO लाया है स्मार्ट पैक और लोकल सपोर्ट — मॉडर्न नेटवर्क जो शहर और गाँव दोनों में सही काम करे। अभी शामिल हों और डिजिटल आज़ादी पाएं।</p>
+        <div style="margin-top:16px">
+          <a class="cta-btn" href="#join" style="margin-right:10px">Join VYO</a>
+          <a href="#plans" style="text-decoration:none;color:var(--blue);font-weight:600">Plans देखें →</a>
+        </div>
+      </div>
+
+      <div class="hero-right">
+        <div class="card" style="width:320px;display:inline-block;text-align:left">
+          <h3 style="margin:0 0 8px">शुरू करें — फ्री ट्रायल</h3>
+          <p style="margin:0;color:var(--muted)">अपना नाम और मोबाइल नंबर छोड़ें — हम आपको कनेक्ट करने की प्रक्रिया भेजेंगे।</p>
+
+          <form id="leadForm" style="margin-top:12px" onsubmit="leadSubmit(event)">
+            <input type="text" id="name" placeholder="पूरा नाम" required />
+            <input type="tel" id="phone" placeholder="मोबाइल नंबर" required />
+            <button type="submit">Request Trial</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="plans" style="margin-top:26px">
+      <h3 style="margin-bottom:6px">हमारे प्लान</h3>
+      <div class="features">
+        <div class="feature">
+          <h4>बेसिक</h4>
+          <p style="color:var(--muted)">कम लागत, रोज़मर्रा ब्राउज़िंग के लिए।</p>
+          <div style="font-weight:700;margin-top:8px">₹199/माह</div>
+        </div>
+        <div class="feature">
+          <h4>पॉपुलर</h4>
+          <p style="color:var(--muted)">वीडियो स्ट्रीमिंग और तेज़ ब्राउज़िंग।</p>
+          <div style="font-weight:700;margin-top:8px">₹399/माह</div>
+        </div>
+        <div class="feature">
+          <h4>प्रेमियम</h4>
+          <p style="color:var(--muted)">भारी डाउनलोड और गेमिंग के लिए।</p>
+          <div style="font-weight:700;margin-top:8px">₹699/माह</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" style="margin-top:30px">
+      <h3>VYO के बारे में</h3>
+      <p style="color:var(--muted)">VYO का लक्ष्य है — आधुनिक टेक्नोलॉजी और लोकल इंफ्रास्ट्रक्चर के ज़रिए भारत को तेज़ और सस्ता इंटरनेट देना। हम छोटे से शुरू करते हैं, पर लक्ष्य बड़ा है: हर घर डिजिटल होना चाहिए।</p>
+    </section>
+
+    <section id="join" style="margin-top:28px">
+      <h3>संपर्क / शामिल हों</h3>
+      <div class="card">
+        <p style="color:var(--muted)">हमें संदेश भेजें — हम 24 घंटे के अंदर जवाब देंगे।</p>
+        <form action="#" onsubmit="contactSubmit(event)">
+          <input type="text" id="cname" placeholder="पूरा नाम" required />
+          <input type="email" id="cemail" placeholder="ईमेल (optional)" />
+          <textarea id="cmessage" placeholder="आपका संदेश" rows="4"></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> VYO • Internet अब सबका • संपर्क: support@vyo.in
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').innerText = new Date().getFullYear();
+
+    function leadSubmit(e){
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      alert('धन्यवाद ' + (name || '') + '! हम जल्द ही ' + phone + ' पर संपर्क करेंगे।');
+      e.target.reset();
+    }
+
+    function contactSubmit(e){
+      e.preventDefault();
+      alert('आपका संदेश रिसीव हुआ। हम जल्द संपर्क करेंगे।');
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
